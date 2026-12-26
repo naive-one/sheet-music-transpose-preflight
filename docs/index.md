@@ -14,7 +14,9 @@ Built as an open-source companion utility for [Transposio](https://transposio.co
 ## Companion Online Tools on Transposio
 
 - [Transposio Sheet Music Transposer](https://transposio.com/) — Free browser transposition for MusicXML, MXL, and MIDI plus Page-1 PDF preview.
-- [Transpose PDF Sheet Music](https://transposio.com/transpose-pdf-sheet-music) — Change keys on printed or scanned PDF scores and export 300 DPI PDF, MXL, or MIDI.
+- [Transpose PDF Sheet Music](https://transposio.com/transpose-pdf-sheet-music)
+- [Instrument Transposition Calculator](https://transposio.com/instrument-transposition-calculator)
+- [MusicXML to PDF Converter](https://transposio.com/musicxml-to-pdf) — Change keys on printed or scanned PDF scores and export 300 DPI PDF, MXL, or MIDI.
 - [PDF to MusicXML Converter](https://transposio.com/pdf-to-musicxml) — Convert sheet music PDFs into editable `.musicxml` / `.mxl` for MuseScore, Dorico, Sibelius, or Finale.
 - [PDF to MIDI Converter](https://transposio.com/pdf-to-midi) — Turn printed sheet music PDFs into playable multi-track MIDI rehearsal files.
 - [Sheet Music to MIDI](https://transposio.com/sheet-music-to-midi) — Extract MIDI from scanned or digital scores with Web Audio playback.
