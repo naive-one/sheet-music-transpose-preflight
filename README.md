@@ -54,3 +54,4 @@ node --test test/*.test.mjs
 - Blogger Engineering Notes: https://transposio.blogspot.com/2026/12/how-circle-of-fifths-key-selection-and.html
 
 - **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/sheet-music-transpose-preflight
+- **Mataroa Engineering Notes (Dofollow)**: https://transposionotes.mataroa.blog/blog/transposing-instrument-offsets-circle-of-fifths-keys-clean-pdfmusicxml-workflows/
