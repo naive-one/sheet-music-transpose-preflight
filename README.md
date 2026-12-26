@@ -57,3 +57,5 @@ node --test test/*.test.mjs
 
 - **Glama MCP Directory**: https://glama.ai/mcp/servers/naive-one/sheet-music-transpose-preflight
 - **Mataroa Engineering Notes (Dofollow)**: https://transposionotes.mataroa.blog/blog/transposing-instrument-offsets-circle-of-fifths-keys-clean-pdfmusicxml-workflows/
+- **Go Package Docs (`pkg.go.dev`, Dofollow)**: https://pkg.go.dev/github.com/naive-one/sheet-music-transpose-preflight
+- **Socket Security Registry**: https://socket.dev/go/package/github.com/naive-one/sheet-music-transpose-preflight
