@@ -47,3 +47,7 @@ node --test test/*.test.mjs
 
 - GitHub Pages Docs: https://naive-one.github.io/sheet-music-transpose-preflight/
 - Read the Docs: https://sheet-music-transpose-preflight.readthedocs.io/en/latest/
+- Telegraph Engineering Reference: https://telegra.ph/Sheet-Music-Transposition-Preflight-Reference-Circle-of-Fifths-BbEbF-Offsets--300-DPI-OMR-12-26
+- Indie Hackers Product Page: https://www.indiehackers.com/product/transposio
+- DevHunt Listing: https://devhunt.org/tool/transposio
+- Website Launches Directory: https://websitelaunches.com/site/transposio.com
