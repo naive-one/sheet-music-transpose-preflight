@@ -51,3 +51,4 @@ node --test test/*.test.mjs
 - Indie Hackers Product Page: https://www.indiehackers.com/product/transposio
 - DevHunt Listing: https://devhunt.org/tool/transposio
 - Website Launches Directory: https://websitelaunches.com/site/transposio.com
+- Blogger Engineering Notes: https://transposio.blogspot.com/2026/12/how-circle-of-fifths-key-selection-and.html
