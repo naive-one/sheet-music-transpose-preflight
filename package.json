@@ -1,0 +1,31 @@
+{
+  "name": "sheet-music-transpose-preflight",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & stdio MCP server for sheet music key transposition math, transposing instrument offsets (Bb/Eb/F), MusicXML/MIDI preflight inspection, and 300 DPI OMR scan checks.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sheet-transpose-preflight": "./src/cli.mjs",
+    "sheet-transpose-mcp": "./src/mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "sheet-music",
+    "transposer",
+    "musicxml",
+    "midi",
+    "omr",
+    "music-theory",
+    "mcp-server"
+  ],
+  "homepage": "https://transposio.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/naive-one/sheet-music-transpose-preflight.git"
+  }
+}

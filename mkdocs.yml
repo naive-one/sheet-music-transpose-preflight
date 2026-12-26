@@ -1,0 +1,12 @@
+site_name: Sheet Music Transpose Preflight
+site_description: Zero-dependency CLI & stdio MCP server for key transposition math, transposing instrument offsets, MusicXML/MIDI preflight, and 300 DPI OMR checks.
+site_url: https://naive-one.github.io/sheet-music-transpose-preflight/
+repo_url: https://github.com/naive-one/sheet-music-transpose-preflight
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Transposition Math & Enharmonics: transposition-math.md
+  - Transposing Instruments & Clefs: instruments-and-clefs.md
+  - MusicXML & MIDI Preflight: musicxml-midi-preflight.md
+  - 300 DPI OMR Scan Checklist: omr-scan-checklist.md
