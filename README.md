@@ -38,6 +38,8 @@ node --test test/*.test.mjs
 
 - [Transposio — Online Sheet Music Transposer](https://transposio.com/)
 - [Transpose PDF Sheet Music](https://transposio.com/transpose-pdf-sheet-music)
+- [Instrument Transposition Calculator (Bb, Eb, F, G, A)](https://transposio.com/instrument-transposition-calculator)
+- [MusicXML to PDF Converter (Free Browser)](https://transposio.com/musicxml-to-pdf)
 - [PDF to MusicXML Converter](https://transposio.com/pdf-to-musicxml)
 - [PDF to MIDI Converter](https://transposio.com/pdf-to-midi)
 - [Sheet Music to MIDI](https://transposio.com/sheet-music-to-midi)
