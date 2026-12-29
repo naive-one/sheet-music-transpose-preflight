@@ -59,3 +59,5 @@ node --test test/*.test.mjs
 - **Mataroa Engineering Notes (Dofollow)**: https://transposionotes.mataroa.blog/blog/transposing-instrument-offsets-circle-of-fifths-keys-clean-pdfmusicxml-workflows/
 - **Go Package Docs (`pkg.go.dev`, Dofollow)**: https://pkg.go.dev/github.com/naive-one/sheet-music-transpose-preflight
 - **Socket Security Registry**: https://socket.dev/go/package/github.com/naive-one/sheet-music-transpose-preflight
+
+- MCPServers.org listing: https://mcpservers.org/servers/naive-one/sheet-music-transpose-preflight
